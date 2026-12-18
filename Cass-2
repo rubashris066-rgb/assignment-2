@@ -1,0 +1,43 @@
+Week 2 – Arrays & Functions (Python)
+Assignments
+1. Find the largest element in an array.
+arr = [10, 25, 5, 40, 15]
+print("Largest element:", max(arr))
+Output:
+Largest element: 40
+2. Count positive and negative numbers.
+arr = [10, -5, 20, -8, 0, 15]
+positive = 0
+negative = 0
+for i in arr:   
+if i > 0:     
+positive += 1   
+elif i < 0:     
+negative += 1
+print("Positive numbers:", positive)
+print("Negative numbers:", negative)
+Output:
+Positive numbers: 3
+Negative numbers: 2
+3. Write a function to find factorial.
+def factorial(n): 
+fact = 1   
+for i in range(1, n + 1):      
+fact *= i   
+return factnum = 5
+print("Factorial:", factorial(num))
+Output:
+Factorial: 120
+4. Add two matrices.
+A = [[1, 2],     [3, 4]]
+B = [[5, 6],     [7, 8]]
+result = [[0, 0],          [0, 0]]for i in range(2): 
+for j in range(2):      
+result[i][j] = A[i][j] + B[i][j]
+print("Sum of matrices:")
+for row in result:  
+print(row)
+Output:
+Sum of matrices:
+[6, 8]
+[10, 12]
